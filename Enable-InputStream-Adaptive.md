@@ -28,4 +28,4 @@ The guides will show you how to enable InputStream Adaptive on Kodi Krypton/Leia
 InputStream Adaptive is now enabled
 
 ### Notes:
-Instructions are pulled from https://seo-michael.co.uk/
+Instructions are pulled from https://seo-michael.co.uk/how-to-enable-rtmp-input-inputstream-adaptive-kodi/
