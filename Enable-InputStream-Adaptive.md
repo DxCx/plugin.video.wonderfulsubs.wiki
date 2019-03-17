@@ -1,4 +1,4 @@
-The guide will show you how to enable InputStream Adaptive on Kodi Krypton/Leia
+This guide will show you how to enable InputStream Adaptive on Kodi Krypton/Leia
 
 ### Assumptions:
 
