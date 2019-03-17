@@ -22,7 +22,7 @@ choose ADD, In the two options enter in; Path: https://github.com/dxcx/plugin.vi
 7. Click install from zip
 8. Click external storage folder
 9. Click download folder
-10. Click repo.plugin.video.9anime-0.0.3 zip file
+10. Click repo.plugin.video.9anime-x.x.x zip file
 11. Click on the zip file and the repo will install.
 12. Once installed go to install from repository
 13. Select '9Anime Kodi Repository'
