@@ -15,7 +15,7 @@ The WonderfulSubs addon is written in Python for Android; Windows; Linux and Mac
 * Watch status tracking
 * Add your favorite Anime to your Favorites list, for easy access later
 * View and update your episode progress for Kitsu, AniList, and MAL lists (for now, it updates episode progress for Kitsu and MAL only, but AniList is planned)
-* Note for Airing Anime Calendar: time shown, does not reflect the time the episode for that anime will be available to watch in addon. Data is provided by [AniChart](https://anichart.net/airing)
+* Note for Airing Anime Calendar: time shown, does not reflect the time the episode for that anime will be available to watch in addon. It's the time episode aired in Japan.Data is provided by [AniChart](https://anichart.net/airing)
 
 
 ### Instructions:
