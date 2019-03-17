@@ -16,7 +16,7 @@ This step by step guide is for learning purposes only, and demonstrates installi
 4. Scroll up to the icon of the package and click on it
 5. Scroll to “install from zip file”
 6. Scroll down to External Storage and open folder, then open the downloader folder
-7. Inside the downloader folder find the repo.plugin.video.9anime-0.0.3 file
+7. Inside the downloader folder find the repo.plugin.video.9anime-x.x.x file
 8. Click on the zip file and the repo will install.
 9. Once installed go to install from repository
 10. Select '9Anime Kodi Repository'
