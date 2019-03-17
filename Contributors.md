@@ -1,0 +1,12 @@
+I would like to Thanks those who contributed so far:
+ - [githubus11](https://www.github.com/githubus11)
+ - [hoppler](https://www.github.com/hoppler)
+ - [tinymovingparts](https://github.com/tinymovingparts)
+ - [Cozmmando](https://github.com/Cozmmando)
+ - [LordCorellon](https://github.com/LordCorellon)
+ - [miasmaejuices](https://github.com/miasmaejuices)
+ - [SwagOtaku](https://github.com/SwagOtaku)
+ - [Prometheusx-git](https://github.com/Prometheusx-git)
+ - [ThePyrotechnic](https://github.com/ThePyrotechnic)
+ - [xakiru](https://github.com/xakiru)
+ - [RedNinjaX](https://github.com/RedNinjaX)
