@@ -1,4 +1,4 @@
-This step by step guide is for learning purposes only, and demonstrates installing the plugin for the Amazon Fire TV Stick.
+This step by step guide is for learning purposes only, and demonstrates installing the plugin for Linux CLi (server)
 
 ### Assumptions:
 
