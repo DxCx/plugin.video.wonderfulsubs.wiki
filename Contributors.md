@@ -10,3 +10,4 @@ I would like to Thanks those who contributed so far:
  - [ThePyrotechnic](https://github.com/ThePyrotechnic)
  - [xakiru](https://github.com/xakiru)
  - [RedNinjaX](https://github.com/RedNinjaX)
+ - [doko-desuka](https://github.com/doko-desuka)
